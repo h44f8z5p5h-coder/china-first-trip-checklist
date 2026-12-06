@@ -238,6 +238,28 @@
         border-top:1px dashed var(--line-strong);padding-top:14px;
       }
 
+      /* ---------- Personal service ---------- */
+      .svc-grid{display:grid;grid-template-columns:1fr;gap:12px;margin-top:20px}
+      @media(min-width:640px){.svc-grid{grid-template-columns:repeat(3,1fr)}}
+      .svc-card{
+        border:1px solid var(--line);border-radius:var(--radius);background:var(--bg-card);
+        padding:20px;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:6px;
+      }
+      .svc-card h3{font-size:17px;margin:0;line-height:1.3}
+      .svc-card p{font-size:14px;color:var(--ink-2);margin:0;line-height:1.55;flex:1}
+      .svc-price{
+        margin-top:10px;font-size:14.5px;font-weight:800;color:var(--red);
+      }
+      .svc-cta{margin-top:22px}
+      .svc-btn{
+        display:inline-flex;align-items:center;gap:8px;
+        background:var(--red);color:#fff;text-decoration:none;
+        font-weight:700;font-size:15.5px;
+        border-radius:10px;padding:13px 20px;min-height:48px;
+      }
+      .svc-btn:hover{background:var(--red-ink)}
+      .svc-note{margin:10px 0 0;font-size:13.5px;color:var(--ink-3);line-height:1.55}
+
       /* ---------- Footer ---------- */
       footer{margin-top:56px;border-top:1px solid var(--line);padding-top:22px}
       footer p{font-size:13.5px;color:var(--ink-3);margin:0 0 8px;line-height:1.6}
@@ -611,6 +633,37 @@
 
         </div>
         <p class="disclosure"><strong>Disclosure:</strong> Some links on this page are affiliate links. If you buy through them, this site may earn a commission at no extra cost to you. The checklist itself is free and stays the same either way.</p>
+      </section>
+
+      <!-- ============ PERSONAL SERVICE ============ -->
+      <section class="section" id="shanghai-help">
+        <h2>Need a hand with your Shanghai trip?</h2>
+        <p class="sub">I live in Shanghai and I plan trips for first-time visitors — the bookings, the payment setup, the order things have to happen in. I plan it for you.</p>
+        <div class="svc-grid">
+
+          <article class="svc-card">
+            <h3>Custom itinerary plan</h3>
+            <p>A day-by-day Shanghai plan built around your dates: what to book, when to book it, and how the days fit together. Delivered as a document.</p>
+            <span class="svc-price">$49–99 flat</span>
+          </article>
+
+          <article class="svc-card">
+            <h3>On-the-ground help</h3>
+            <p>Someone local in your corner while you're here: reservations, payments, getting around, fixing problems as they come up.</p>
+            <span class="svc-price">Per day — ask for a quote</span>
+          </article>
+
+          <article class="svc-card">
+            <h3>Private guided day</h3>
+            <p>A full day with a local guide, at your pace — no group, no shopping stops, no being herded.</p>
+            <span class="svc-price">Per day — ask for a quote</span>
+          </article>
+
+        </div>
+        <div class="svc-cta">
+          <a class="svc-btn" href="mailto:ewan042626@gmail.com?subject=Shanghai%20trip%20help">Email me your dates →</a>
+          <p class="svc-note">Tell me your dates and what you're stuck on — I reply personally, usually within a day.</p>
+        </div>
       </section>
 
       <footer>
